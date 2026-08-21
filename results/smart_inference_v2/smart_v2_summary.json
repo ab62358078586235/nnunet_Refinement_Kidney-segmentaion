@@ -1,0 +1,9 @@
+{
+  "best_threshold": 0.6,
+  "n_refined": 2,
+  "n_kept": 11,
+  "nn_dice_mean": 0.6527,
+  "final_dice_mean": 0.6533,
+  "delta_mean": 0.0005,
+  "n_improved": 2
+}

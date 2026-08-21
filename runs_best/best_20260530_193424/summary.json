@@ -1,0 +1,12 @@
+{
+  "total_cases": 100,
+  "nn_dice_mean": 0.4256,
+  "nn_dice_std": 0.124,
+  "ref_dice_mean": 0.4541,
+  "ref_dice_std": 0.1388,
+  "delta_mean": 0.0285,
+  "nn_hd95_mean": 25.81,
+  "ref_hd95_mean": 13.47,
+  "improved_dice": 63,
+  "improved_hd95": 82
+}

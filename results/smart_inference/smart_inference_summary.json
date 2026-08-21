@@ -1,0 +1,10 @@
+{
+  "threshold": 0.75,
+  "total_cases": 13,
+  "refined_cases": 1,
+  "kept_cases": 12,
+  "overall_nn_dice": 0.6527,
+  "overall_fin_dice": 0.6531,
+  "overall_delta": 0.0003,
+  "cases_improved": 1
+}

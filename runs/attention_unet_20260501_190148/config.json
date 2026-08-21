@@ -1,0 +1,10 @@
+{
+  "data_dir": "D:/nnUNet/refinement_project/dataset",
+  "runs_dir": "D:/nnUNet/refinement_project/runs",
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "empty_ratio": 0.15,
+  "min_kidney_voxels": 10,
+  "base_features": 32
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "config": "SimpleCNN_BCE",
+    "description": "Baseline: 3-layer CNN + BCE loss",
+    "model": "simple_cnn",
+    "loss": "bce",
+    "augmentation": false,
+    "parameters": 4977,
+    "best_loss": 0.0688,
+    "nn_dice": 0.5429,
+    "ref_dice": 0.543,
+    "delta": 0.0002,
+    "nn_std": 0.047,
+    "ref_std": 0.047
+  },
+  {
+    "config": "SimpleCNN_BCE_Dice",
+    "description": "3-layer CNN + BCE + Dice loss",
+    "model": "simple_cnn",
+    "loss": "bce_dice",
+    "augmentation": false,
+    "parameters": 4977,
+    "best_loss": 0.2572,
+    "nn_dice": 0.5429,
+    "ref_dice": 0.5429,
+    "delta": -0.0,
+    "nn_std": 0.047,
+    "ref_std": 0.047
+  },
+  {
+    "config": "UNet2D_BCE_Dice",
+    "description": "U-Net 2D + BCE + Dice loss",
+    "model": "unet2d",
+    "loss": "bce_dice",
+    "augmentation": false,
+    "parameters": 1942433,
+    "best_loss": 0.23337,
+    "nn_dice": 0.5429,
+    "ref_dice": 0.5412,
+    "delta": -0.0016,
+    "nn_std": 0.047,
+    "ref_std": 0.0481
+  },
+  {
+    "config": "UNet2D_BCE_Dice_Aug",
+    "description": "U-Net 2D + BCE + Dice + Augmentation",
+    "model": "unet2d",
+    "loss": "bce_dice",
+    "augmentation": true,
+    "parameters": 1942433,
+    "best_loss": 0.22653,
+    "nn_dice": 0.5429,
+    "ref_dice": 0.5452,
+    "delta": 0.0023,
+    "nn_std": 0.047,
+    "ref_std": 0.0469
+  },
+  {
+    "config": "AttentionUNet_Full",
+    "description": "Attention U-Net + BCE+Dice+Focal + Aug (OURS)",
+    "model": "attention_unet",
+    "loss": "comprehensive",
+    "augmentation": true,
+    "parameters": 1965045,
+    "best_loss": 0.19252,
+    "nn_dice": 0.5429,
+    "ref_dice": 0.5453,
+    "delta": 0.0025,
+    "nn_std": 0.047,
+    "ref_std": 0.0469
+  }
+]

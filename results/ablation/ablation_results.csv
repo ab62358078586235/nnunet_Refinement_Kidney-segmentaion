@@ -1,0 +1,6 @@
+config,description,model,loss,augmentation,parameters,best_loss,nn_dice,ref_dice,delta,nn_std,ref_std
+SimpleCNN_BCE,Baseline: 3-layer CNN + BCE loss,simple_cnn,bce,False,4977,0.0688,0.5429,0.543,0.0002,0.047,0.047
+SimpleCNN_BCE_Dice,3-layer CNN + BCE + Dice loss,simple_cnn,bce_dice,False,4977,0.2572,0.5429,0.5429,-0.0,0.047,0.047
+UNet2D_BCE_Dice,U-Net 2D + BCE + Dice loss,unet2d,bce_dice,False,1942433,0.23337,0.5429,0.5412,-0.0016,0.047,0.0481
+UNet2D_BCE_Dice_Aug,U-Net 2D + BCE + Dice + Augmentation,unet2d,bce_dice,True,1942433,0.22653,0.5429,0.5452,0.0023,0.047,0.0469
+AttentionUNet_Full,Attention U-Net + BCE+Dice+Focal + Aug (OURS),attention_unet,comprehensive,True,1965045,0.19252,0.5429,0.5453,0.0025,0.047,0.0469

@@ -1,0 +1,15 @@
+{
+  "data_dir": "D:/nnUNet/refinement_project/dataset_v2",
+  "pred_dir": "D:/nnUNet/predict_output_v2",
+  "runs_dir": "D:/nnUNet/refinement_project/runs_best",
+  "epochs": 200,
+  "lr": 0.001,
+  "min_lr": 1e-07,
+  "weight_decay": 0.0001,
+  "empty_ratio": 0.1,
+  "min_kidney_voxels": 10,
+  "base_features": 16,
+  "n_folds": 5,
+  "tta": true,
+  "ensemble": true
+}

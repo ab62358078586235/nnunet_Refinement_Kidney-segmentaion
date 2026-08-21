@@ -1,0 +1,1202 @@
+{
+  "case_0001": {
+    "original_folder": "001-01_v2a",
+    "image_file": "case_0001.nii.gz",
+    "label_file": "case_0001.nii.gz",
+    "original_seg_file": "001-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 25405
+  },
+  "case_0002": {
+    "original_folder": "001-01_v3",
+    "image_file": "case_0002.nii.gz",
+    "label_file": "case_0002.nii.gz",
+    "original_seg_file": "001-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 27043
+  },
+  "case_0003": {
+    "original_folder": "003-01_v2a",
+    "image_file": "case_0003.nii.gz",
+    "label_file": "case_0003.nii.gz",
+    "original_seg_file": "003-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 18181
+  },
+  "case_0004": {
+    "original_folder": "003-01_v3",
+    "image_file": "case_0004.nii.gz",
+    "label_file": "case_0004.nii.gz",
+    "original_seg_file": "003-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 17907
+  },
+  "case_0005": {
+    "original_folder": "004-01_v2a",
+    "image_file": "case_0005.nii.gz",
+    "label_file": "case_0005.nii.gz",
+    "original_seg_file": "004-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 19712
+  },
+  "case_0006": {
+    "original_folder": "004-01_v3",
+    "image_file": "case_0006.nii.gz",
+    "label_file": "case_0006.nii.gz",
+    "original_seg_file": "004-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 16795
+  },
+  "case_0007": {
+    "original_folder": "005-01_v2a",
+    "image_file": "case_0007.nii.gz",
+    "label_file": "case_0007.nii.gz",
+    "original_seg_file": "005-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 20487
+  },
+  "case_0008": {
+    "original_folder": "005-01_v3",
+    "image_file": "case_0008.nii.gz",
+    "label_file": "case_0008.nii.gz",
+    "original_seg_file": "005-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 21257
+  },
+  "case_0009": {
+    "original_folder": "006-01_v2a",
+    "image_file": "case_0009.nii.gz",
+    "label_file": "case_0009.nii.gz",
+    "original_seg_file": "006-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 50824
+  },
+  "case_0010": {
+    "original_folder": "006-01_v3",
+    "image_file": "case_0010.nii.gz",
+    "label_file": "case_0010.nii.gz",
+    "original_seg_file": "006-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 51689
+  },
+  "case_0011": {
+    "original_folder": "008-01_v2a",
+    "image_file": "case_0011.nii.gz",
+    "label_file": "case_0011.nii.gz",
+    "original_seg_file": "008-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 27739
+  },
+  "case_0012": {
+    "original_folder": "008-01_v3",
+    "image_file": "case_0012.nii.gz",
+    "label_file": "case_0012.nii.gz",
+    "original_seg_file": "008-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 24489
+  },
+  "case_0013": {
+    "original_folder": "009-01_v2a",
+    "image_file": "case_0013.nii.gz",
+    "label_file": "case_0013.nii.gz",
+    "original_seg_file": "009-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 19610
+  },
+  "case_0014": {
+    "original_folder": "009-01_v3",
+    "image_file": "case_0014.nii.gz",
+    "label_file": "case_0014.nii.gz",
+    "original_seg_file": "009-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 20494
+  },
+  "case_0015": {
+    "original_folder": "010-01_v2a",
+    "image_file": "case_0015.nii.gz",
+    "label_file": "case_0015.nii.gz",
+    "original_seg_file": "010-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 32180
+  },
+  "case_0016": {
+    "original_folder": "010-01_v3",
+    "image_file": "case_0016.nii.gz",
+    "label_file": "case_0016.nii.gz",
+    "original_seg_file": "010-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 30597
+  },
+  "case_0017": {
+    "original_folder": "011-01_v2a",
+    "image_file": "case_0017.nii.gz",
+    "label_file": "case_0017.nii.gz",
+    "original_seg_file": "011-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      19
+    ],
+    "kidney_voxels": 34219
+  },
+  "case_0018": {
+    "original_folder": "011-01_v3",
+    "image_file": "case_0018.nii.gz",
+    "label_file": "case_0018.nii.gz",
+    "original_seg_file": "011-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 32188
+  },
+  "case_0019": {
+    "original_folder": "012-01_v2a",
+    "image_file": "case_0019.nii.gz",
+    "label_file": "case_0019.nii.gz",
+    "original_seg_file": "012-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 18886
+  },
+  "case_0020": {
+    "original_folder": "012-01_v3",
+    "image_file": "case_0020.nii.gz",
+    "label_file": "case_0020.nii.gz",
+    "original_seg_file": "012-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 21765
+  },
+  "case_0021": {
+    "original_folder": "013-01_v2a",
+    "image_file": "case_0021.nii.gz",
+    "label_file": "case_0021.nii.gz",
+    "original_seg_file": "013-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 29994
+  },
+  "case_0022": {
+    "original_folder": "013-01_v3",
+    "image_file": "case_0022.nii.gz",
+    "label_file": "case_0022.nii.gz",
+    "original_seg_file": "013-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 28302
+  },
+  "case_0023": {
+    "original_folder": "015-01_v2a",
+    "image_file": "case_0023.nii.gz",
+    "label_file": "case_0023.nii.gz",
+    "original_seg_file": "015-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 29433
+  },
+  "case_0024": {
+    "original_folder": "015-01_v3",
+    "image_file": "case_0024.nii.gz",
+    "label_file": "case_0024.nii.gz",
+    "original_seg_file": "015-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 27966
+  },
+  "case_0025": {
+    "original_folder": "016-01_v2a",
+    "image_file": "case_0025.nii.gz",
+    "label_file": "case_0025.nii.gz",
+    "original_seg_file": "016-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 23929
+  },
+  "case_0026": {
+    "original_folder": "016-01_v3",
+    "image_file": "case_0026.nii.gz",
+    "label_file": "case_0026.nii.gz",
+    "original_seg_file": "016-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 23149
+  },
+  "case_0027": {
+    "original_folder": "017-01_v2a",
+    "image_file": "case_0027.nii.gz",
+    "label_file": "case_0027.nii.gz",
+    "original_seg_file": "017-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 30260
+  },
+  "case_0028": {
+    "original_folder": "017-01_v3",
+    "image_file": "case_0028.nii.gz",
+    "label_file": "case_0028.nii.gz",
+    "original_seg_file": "017-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 30096
+  },
+  "case_0029": {
+    "original_folder": "018-01_v2a",
+    "image_file": "case_0029.nii.gz",
+    "label_file": "case_0029.nii.gz",
+    "original_seg_file": "018-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 35526
+  },
+  "case_0030": {
+    "original_folder": "018-01_v3",
+    "image_file": "case_0030.nii.gz",
+    "label_file": "case_0030.nii.gz",
+    "original_seg_file": "018-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 41011
+  },
+  "case_0031": {
+    "original_folder": "019-01_v2a",
+    "image_file": "case_0031.nii.gz",
+    "label_file": "case_0031.nii.gz",
+    "original_seg_file": "019-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 21943
+  },
+  "case_0032": {
+    "original_folder": "019-01_v3",
+    "image_file": "case_0032.nii.gz",
+    "label_file": "case_0032.nii.gz",
+    "original_seg_file": "019-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 23112
+  },
+  "case_0033": {
+    "original_folder": "021-01_v2a",
+    "image_file": "case_0033.nii.gz",
+    "label_file": "case_0033.nii.gz",
+    "original_seg_file": "021-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 31998
+  },
+  "case_0034": {
+    "original_folder": "021-01_v3",
+    "image_file": "case_0034.nii.gz",
+    "label_file": "case_0034.nii.gz",
+    "original_seg_file": "021-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 31340
+  },
+  "case_0035": {
+    "original_folder": "022-01_v2a",
+    "image_file": "case_0035.nii.gz",
+    "label_file": "case_0035.nii.gz",
+    "original_seg_file": "022-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 37495
+  },
+  "case_0036": {
+    "original_folder": "022-01_v3",
+    "image_file": "case_0036.nii.gz",
+    "label_file": "case_0036.nii.gz",
+    "original_seg_file": "022-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 37624
+  },
+  "case_0037": {
+    "original_folder": "023-01_v2a",
+    "image_file": "case_0037.nii.gz",
+    "label_file": "case_0037.nii.gz",
+    "original_seg_file": "023-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 36402
+  },
+  "case_0038": {
+    "original_folder": "023-01_v3",
+    "image_file": "case_0038.nii.gz",
+    "label_file": "case_0038.nii.gz",
+    "original_seg_file": "023-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 38403
+  },
+  "case_0039": {
+    "original_folder": "024-01_v2a",
+    "image_file": "case_0039.nii.gz",
+    "label_file": "case_0039.nii.gz",
+    "original_seg_file": "024-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 29980
+  },
+  "case_0040": {
+    "original_folder": "024-01_v3",
+    "image_file": "case_0040.nii.gz",
+    "label_file": "case_0040.nii.gz",
+    "original_seg_file": "024-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 27829
+  },
+  "case_0041": {
+    "original_folder": "501-01_v2a",
+    "image_file": "case_0041.nii.gz",
+    "label_file": "case_0041.nii.gz",
+    "original_seg_file": "501-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 26097
+  },
+  "case_0042": {
+    "original_folder": "501-01_v2b",
+    "image_file": "case_0042.nii.gz",
+    "label_file": "case_0042.nii.gz",
+    "original_seg_file": "501-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 25799
+  },
+  "case_0043": {
+    "original_folder": "501-01_v3",
+    "image_file": "case_0043.nii.gz",
+    "label_file": "case_0043.nii.gz",
+    "original_seg_file": "501-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 25473
+  },
+  "case_0044": {
+    "original_folder": "503-01_v2a",
+    "image_file": "case_0044.nii.gz",
+    "label_file": "case_0044.nii.gz",
+    "original_seg_file": "503-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 17371
+  },
+  "case_0045": {
+    "original_folder": "503-01_v2b",
+    "image_file": "case_0045.nii.gz",
+    "label_file": "case_0045.nii.gz",
+    "original_seg_file": "503-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 19349
+  },
+  "case_0046": {
+    "original_folder": "503-01_v3",
+    "image_file": "case_0046.nii.gz",
+    "label_file": "case_0046.nii.gz",
+    "original_seg_file": "503-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 17967
+  },
+  "case_0047": {
+    "original_folder": "504-01_v2a",
+    "image_file": "case_0047.nii.gz",
+    "label_file": "case_0047.nii.gz",
+    "original_seg_file": "504-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 23730
+  },
+  "case_0048": {
+    "original_folder": "504-01_v2b",
+    "image_file": "case_0048.nii.gz",
+    "label_file": "case_0048.nii.gz",
+    "original_seg_file": "504-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 23871
+  },
+  "case_0049": {
+    "original_folder": "504-01_v3",
+    "image_file": "case_0049.nii.gz",
+    "label_file": "case_0049.nii.gz",
+    "original_seg_file": "504-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 19670
+  },
+  "case_0050": {
+    "original_folder": "505-01_v2a",
+    "image_file": "case_0050.nii.gz",
+    "label_file": "case_0050.nii.gz",
+    "original_seg_file": "505-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 17870
+  },
+  "case_0051": {
+    "original_folder": "505-01_v2b",
+    "image_file": "case_0051.nii.gz",
+    "label_file": "case_0051.nii.gz",
+    "original_seg_file": "505-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 16276
+  },
+  "case_0052": {
+    "original_folder": "505-01_v3",
+    "image_file": "case_0052.nii.gz",
+    "label_file": "case_0052.nii.gz",
+    "original_seg_file": "505-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 17809
+  },
+  "case_0053": {
+    "original_folder": "506-01_v2a",
+    "image_file": "case_0053.nii.gz",
+    "label_file": "case_0053.nii.gz",
+    "original_seg_file": "506-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 23940
+  },
+  "case_0054": {
+    "original_folder": "506-01_v2b",
+    "image_file": "case_0054.nii.gz",
+    "label_file": "case_0054.nii.gz",
+    "original_seg_file": "506-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 24909
+  },
+  "case_0055": {
+    "original_folder": "506-01_v3",
+    "image_file": "case_0055.nii.gz",
+    "label_file": "case_0055.nii.gz",
+    "original_seg_file": "506-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 23825
+  },
+  "case_0056": {
+    "original_folder": "507-01_v2a",
+    "image_file": "case_0056.nii.gz",
+    "label_file": "case_0056.nii.gz",
+    "original_seg_file": "507-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 27856
+  },
+  "case_0057": {
+    "original_folder": "507-01_v2b",
+    "image_file": "case_0057.nii.gz",
+    "label_file": "case_0057.nii.gz",
+    "original_seg_file": "507-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 29586
+  },
+  "case_0058": {
+    "original_folder": "507-01_v3",
+    "image_file": "case_0058.nii.gz",
+    "label_file": "case_0058.nii.gz",
+    "original_seg_file": "507-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 28901
+  },
+  "case_0059": {
+    "original_folder": "508-01_v2a",
+    "image_file": "case_0059.nii.gz",
+    "label_file": "case_0059.nii.gz",
+    "original_seg_file": "508-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 31890
+  },
+  "case_0060": {
+    "original_folder": "508-01_v2b",
+    "image_file": "case_0060.nii.gz",
+    "label_file": "case_0060.nii.gz",
+    "original_seg_file": "508-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 32222
+  },
+  "case_0061": {
+    "original_folder": "508-01_v3",
+    "image_file": "case_0061.nii.gz",
+    "label_file": "case_0061.nii.gz",
+    "original_seg_file": "508-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 32776
+  },
+  "case_0062": {
+    "original_folder": "509-01_v2a",
+    "image_file": "case_0062.nii.gz",
+    "label_file": "case_0062.nii.gz",
+    "original_seg_file": "509-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 29629
+  },
+  "case_0063": {
+    "original_folder": "509-01_v2b",
+    "image_file": "case_0063.nii.gz",
+    "label_file": "case_0063.nii.gz",
+    "original_seg_file": "509-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 28598
+  },
+  "case_0064": {
+    "original_folder": "509-01_v3",
+    "image_file": "case_0064.nii.gz",
+    "label_file": "case_0064.nii.gz",
+    "original_seg_file": "509-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 30917
+  },
+  "case_0065": {
+    "original_folder": "510-01_v2a",
+    "image_file": "case_0065.nii.gz",
+    "label_file": "case_0065.nii.gz",
+    "original_seg_file": "510-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 34598
+  },
+  "case_0066": {
+    "original_folder": "510-01_v2b",
+    "image_file": "case_0066.nii.gz",
+    "label_file": "case_0066.nii.gz",
+    "original_seg_file": "510-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 30667
+  },
+  "case_0067": {
+    "original_folder": "510-01_v3",
+    "image_file": "case_0067.nii.gz",
+    "label_file": "case_0067.nii.gz",
+    "original_seg_file": "510-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 33837
+  },
+  "case_0068": {
+    "original_folder": "511-01_v2a",
+    "image_file": "case_0068.nii.gz",
+    "label_file": "case_0068.nii.gz",
+    "original_seg_file": "511-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 20639
+  },
+  "case_0069": {
+    "original_folder": "511-01_v2b",
+    "image_file": "case_0069.nii.gz",
+    "label_file": "case_0069.nii.gz",
+    "original_seg_file": "511-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 21570
+  },
+  "case_0070": {
+    "original_folder": "511-01_v3",
+    "image_file": "case_0070.nii.gz",
+    "label_file": "case_0070.nii.gz",
+    "original_seg_file": "511-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 21502
+  },
+  "case_0071": {
+    "original_folder": "512-01_v2a",
+    "image_file": "case_0071.nii.gz",
+    "label_file": "case_0071.nii.gz",
+    "original_seg_file": "512-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 36557
+  },
+  "case_0072": {
+    "original_folder": "512-01_v2b",
+    "image_file": "case_0072.nii.gz",
+    "label_file": "case_0072.nii.gz",
+    "original_seg_file": "512-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 34976
+  },
+  "case_0073": {
+    "original_folder": "512-01_v3",
+    "image_file": "case_0073.nii.gz",
+    "label_file": "case_0073.nii.gz",
+    "original_seg_file": "512-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 36192
+  },
+  "case_0074": {
+    "original_folder": "513-01_v2a",
+    "image_file": "case_0074.nii.gz",
+    "label_file": "case_0074.nii.gz",
+    "original_seg_file": "513-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 26415
+  },
+  "case_0075": {
+    "original_folder": "513-01_v2b",
+    "image_file": "case_0075.nii.gz",
+    "label_file": "case_0075.nii.gz",
+    "original_seg_file": "513-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 24749
+  },
+  "case_0076": {
+    "original_folder": "513-01_v3",
+    "image_file": "case_0076.nii.gz",
+    "label_file": "case_0076.nii.gz",
+    "original_seg_file": "513-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 26497
+  },
+  "case_0077": {
+    "original_folder": "514-01_v2a",
+    "image_file": "case_0077.nii.gz",
+    "label_file": "case_0077.nii.gz",
+    "original_seg_file": "514-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 29680
+  },
+  "case_0078": {
+    "original_folder": "514-01_v2b",
+    "image_file": "case_0078.nii.gz",
+    "label_file": "case_0078.nii.gz",
+    "original_seg_file": "514-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 33340
+  },
+  "case_0079": {
+    "original_folder": "514-01_v3",
+    "image_file": "case_0079.nii.gz",
+    "label_file": "case_0079.nii.gz",
+    "original_seg_file": "514-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 30007
+  },
+  "case_0080": {
+    "original_folder": "516-01_v2a",
+    "image_file": "case_0080.nii.gz",
+    "label_file": "case_0080.nii.gz",
+    "original_seg_file": "516-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 22433
+  },
+  "case_0081": {
+    "original_folder": "516-01_v2b",
+    "image_file": "case_0081.nii.gz",
+    "label_file": "case_0081.nii.gz",
+    "original_seg_file": "516-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 21543
+  },
+  "case_0082": {
+    "original_folder": "516-01_v3",
+    "image_file": "case_0082.nii.gz",
+    "label_file": "case_0082.nii.gz",
+    "original_seg_file": "516-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 22374
+  },
+  "case_0083": {
+    "original_folder": "517-01_v2a",
+    "image_file": "case_0083.nii.gz",
+    "label_file": "case_0083.nii.gz",
+    "original_seg_file": "517-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 22549
+  },
+  "case_0084": {
+    "original_folder": "517-01_v2b",
+    "image_file": "case_0084.nii.gz",
+    "label_file": "case_0084.nii.gz",
+    "original_seg_file": "517-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 22598
+  },
+  "case_0085": {
+    "original_folder": "517-01_v3",
+    "image_file": "case_0085.nii.gz",
+    "label_file": "case_0085.nii.gz",
+    "original_seg_file": "517-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 21879
+  },
+  "case_0086": {
+    "original_folder": "518-01_v2a",
+    "image_file": "case_0086.nii.gz",
+    "label_file": "case_0086.nii.gz",
+    "original_seg_file": "518-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 30186
+  },
+  "case_0087": {
+    "original_folder": "518-01_v2b",
+    "image_file": "case_0087.nii.gz",
+    "label_file": "case_0087.nii.gz",
+    "original_seg_file": "518-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 30533
+  },
+  "case_0088": {
+    "original_folder": "518-01_v3",
+    "image_file": "case_0088.nii.gz",
+    "label_file": "case_0088.nii.gz",
+    "original_seg_file": "518-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 29042
+  },
+  "case_0089": {
+    "original_folder": "520-01_v2a",
+    "image_file": "case_0089.nii.gz",
+    "label_file": "case_0089.nii.gz",
+    "original_seg_file": "520-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 16466
+  },
+  "case_0090": {
+    "original_folder": "520-01_v2b",
+    "image_file": "case_0090.nii.gz",
+    "label_file": "case_0090.nii.gz",
+    "original_seg_file": "520-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 19987
+  },
+  "case_0091": {
+    "original_folder": "520-01_v3",
+    "image_file": "case_0091.nii.gz",
+    "label_file": "case_0091.nii.gz",
+    "original_seg_file": "520-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 18874
+  },
+  "case_0092": {
+    "original_folder": "521-01_v2a",
+    "image_file": "case_0092.nii.gz",
+    "label_file": "case_0092.nii.gz",
+    "original_seg_file": "521-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 19795
+  },
+  "case_0093": {
+    "original_folder": "521-01_v2b",
+    "image_file": "case_0093.nii.gz",
+    "label_file": "case_0093.nii.gz",
+    "original_seg_file": "521-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 20084
+  },
+  "case_0094": {
+    "original_folder": "521-01_v3",
+    "image_file": "case_0094.nii.gz",
+    "label_file": "case_0094.nii.gz",
+    "original_seg_file": "521-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 20096
+  },
+  "case_0095": {
+    "original_folder": "522-01_v2a",
+    "image_file": "case_0095.nii.gz",
+    "label_file": "case_0095.nii.gz",
+    "original_seg_file": "522-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 26000
+  },
+  "case_0096": {
+    "original_folder": "522-01_v2b",
+    "image_file": "case_0096.nii.gz",
+    "label_file": "case_0096.nii.gz",
+    "original_seg_file": "522-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 26206
+  },
+  "case_0097": {
+    "original_folder": "522-01_v3",
+    "image_file": "case_0097.nii.gz",
+    "label_file": "case_0097.nii.gz",
+    "original_seg_file": "522-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 24532
+  },
+  "case_0098": {
+    "original_folder": "523-01_v2a",
+    "image_file": "case_0098.nii.gz",
+    "label_file": "case_0098.nii.gz",
+    "original_seg_file": "523-01_v2a.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 37972
+  },
+  "case_0099": {
+    "original_folder": "523-01_v2b",
+    "image_file": "case_0099.nii.gz",
+    "label_file": "case_0099.nii.gz",
+    "original_seg_file": "523-01_v2b.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 36708
+  },
+  "case_0100": {
+    "original_folder": "523-01_v3",
+    "image_file": "case_0100.nii.gz",
+    "label_file": "case_0100.nii.gz",
+    "original_seg_file": "523-01_v3.nii",
+    "image_shape": [
+      256,
+      256,
+      17
+    ],
+    "kidney_voxels": 37436
+  }
+}

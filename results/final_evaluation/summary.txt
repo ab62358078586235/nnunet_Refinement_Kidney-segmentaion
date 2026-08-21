@@ -1,0 +1,16 @@
+FINAL EVALUATION RESULTS
+========================================
+Cases evaluated: 100
+
+DICE:
+  nnUNet:  0.6268 +/- 0.0903
+  Refined: 0.9193 +/- 0.0649
+  Delta:   +0.2926
+  p-value: 0.000000
+  Improved: 100/100
+
+HD95:
+  nnUNet:  44.27
+  Refined: 7.28
+  Delta:   -36.98
+  Improved: 99/100

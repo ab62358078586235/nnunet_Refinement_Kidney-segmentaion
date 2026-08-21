@@ -1,0 +1,9 @@
+RETRAIN V2 — Fixed Labels Summary
+========================================
+Fold 1: 0.8181
+Fold 2: 0.8416
+Fold 3: 0.8174
+Fold 4: 0.8115
+Fold 5: 0.8448
+Mean: 0.8267 ± 0.0137
+Total training time: 4826.6 min

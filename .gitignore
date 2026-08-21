@@ -1,0 +1,5 @@
+*.pth
+*.nii.gz
+__pycache__/
+.idea/
+.vscode/

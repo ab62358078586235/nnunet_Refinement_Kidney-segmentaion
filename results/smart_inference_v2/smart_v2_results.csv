@@ -1,0 +1,14 @@
+case,confidence,was_refined,nn_dice,final_dice,delta
+case_0001.nii.gz,0.673,False,0.9991,0.9991,0.0
+case_0002.nii.gz,0.6554,False,0.9992,0.9992,0.0
+case_0003.nii.gz,0.6818,False,0.9993,0.9993,0.0
+case_0004.nii.gz,0.8898,False,0.9996,0.9996,0.0
+case_0005.nii.gz,0.806,False,0.4517,0.4517,0.0
+case_0006.nii.gz,0.6588,False,0.5398,0.5398,0.0
+case_0007.nii.gz,0.5874,True,0.2399,0.2444,0.0045
+case_0008.nii.gz,0.6823,False,0.5377,0.5377,0.0
+case_0009.nii.gz,0.6576,False,0.5635,0.5635,0.0
+case_0010.nii.gz,0.6602,False,0.4848,0.4848,0.0
+case_0011.nii.gz,0.7736,False,0.513,0.513,0.0
+case_0012.nii.gz,0.8002,False,0.6334,0.6334,0.0
+case_0013.nii.gz,0.587,True,0.5247,0.5272,0.0024
